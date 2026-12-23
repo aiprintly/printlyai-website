@@ -8,7 +8,7 @@ export const SITE = {
   priceFallback: 'Contact us for pilot pricing',
 
   businessName: 'Contact Us',
-  supportEmail: 'printlyai@gmail.com',
+  supportEmail: 'aiprintly@gmail.com',
 };
 
 // Leave a link empty until its page is live. It then shows as plain text, not a dead link.
