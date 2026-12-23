@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /vendor/
+Disallow: /admin/
+Disallow: /track/
+Disallow: /s/
